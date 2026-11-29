@@ -1,0 +1,22 @@
+/* Pagine legali — riusa i token del sito */
+.legal-header { border-bottom: 1px solid rgba(157, 109, 107, .25); background: var(--white); }
+.legal-header .header-inner { min-height: 72px; }
+.legal-back { font-size: .82rem; font-weight: 600; color: var(--accent); text-decoration: none; display: inline-flex; gap: .4rem; align-items: center; }
+.legal-back:hover { color: var(--black); }
+.legal { padding-block: clamp(2.5rem, 2rem + 3vw, 5rem); }
+.legal-wrap { max-width: 820px; margin-inline: auto; }
+.legal-head { text-align: center; margin-bottom: 2.5rem; display: flex; flex-direction: column; align-items: center; }
+.legal-head h1 { font-size: clamp(2.1rem, 1.7rem + 1.8vw, 3.2rem); margin-top: 1rem; }
+.legal-draft {
+  padding: 1rem 1.2rem; margin-bottom: 2.5rem; border: 1px solid var(--accent); border-radius: 6px; background: var(--nude);
+  font-size: .9rem; line-height: 1.6;
+}
+.legal h2 { font-size: clamp(1.45rem, 1.3rem + .6vw, 1.85rem); margin-top: 2.4rem; margin-bottom: .8rem; }
+.legal p, .legal li { color: rgba(23, 20, 23, .82); font-size: .97rem; }
+.legal p + p { margin-top: .8rem; }
+.legal ul { list-style: none; padding: 0; margin-top: .6rem; display: grid; gap: .45rem; }
+.legal ul li { position: relative; padding-left: 1.4rem; }
+.legal ul li::before { content: ""; position: absolute; left: 0; top: .8em; width: .65rem; height: 1px; background: var(--accent); }
+.legal a { color: var(--accent); font-weight: 500; }
+.todo { background: rgba(157, 109, 107, .2); padding: 0 .3em; border-radius: 3px; font-weight: 600; color: var(--accent); }
+.legal-updated { margin-top: 3rem; font-size: .82rem; color: rgba(23, 20, 23, .7); }
